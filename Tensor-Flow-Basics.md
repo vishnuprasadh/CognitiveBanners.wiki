@@ -1,0 +1,32 @@
+# Basics
+Tensor flow is a computational framework used for processing of mathematical functions. Key to note its based on Directed Acyclic Graphs.
+It is important to note its distributed in terms of execution.
+
+Tensor flow has tensor board and tensorflow serving. Tensor board is to view the graph of computations while Tensorflow serving is  model for deployment.
+
+# Tensor
+A tensor is basically a edge in a network. A network usually has a node and edge. Node is computations in concept and edge is the data items. These edge keeps connecting and changing at every computation and this edge represents the tensor. 
+
+A tensor has a data type and a shape. 
+Examples below:
+Rank 0 - this has only magnitude
+```
+inputX = tf.variable("20",tf.int32)
+
+```
+Rank 1 - this basically is a vector i.e. magnitude and direction
+```
+inputXY = tf.variable(["20","10"],tf.int32)
+
+```
+Rank2 - this is actually a matrix i.e. table of values. We can imagine this as having atleast one row and one column.
+```
+inputZ = tf.variable([[1,2],[3,4]],tf.int32])
+```
+Rank 3 or above - this is more than two dimensions. There are variety of examples for this like when we do some vector analysis for health of an individual who is 35 years, smoking for 10 years with weight of 90Kg avg and height of 180cms you may want to represent the same as follows:
+```
+inputD1 = tf.zeros([35,10,90,180)
+```
+
+# Neuron and Tensors ?
+If you understand neurons, the abstraction of neuron and neural network represents very closely a tensor flow network.
