@@ -40,6 +40,15 @@ X & Y will be inputs or placeholders used. We continue to tune a and b to ensure
 Hence this a and b will define the outcomes while x & y are inputs or placeholders.
 Variable will keep changing during training and final values are used for prediction like in above case of a and b.
 
+```
+weight = tf.placeholder(tf.int32, shape=[3],name='weight')
+sumweight = tf.reduce_sum(weight,name="sumweight")
+with tf.Session() as sess:
+    print(sess.run(sumweight,feed_dict={weight:[85,90,76]}))
+```
+You can see feed_dict is used to pass values or placeholder values for weight.
+
+
 ## Constants
 Constant are immutable values which you cant change like in any other programs.
 
