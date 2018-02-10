@@ -31,5 +31,19 @@ inputD2 = tf.zeros([1,2,3,4])
 
 ```
 
+## Placeholder and Variables
+Lets say you have equation of y1 = a1 + b1* X1, y2 = a2 + b2 * X2, y3 = a3 + b3 * x3, y4 = a4 + b4x4
+If I say, weight has a direct relation to life expectancy. We say outcome lifeexpectancy is Y and X being weight.
+Then the variables or parameters are a and b. 
+X & Y will be inputs or placeholders used. We continue to tune a and b to ensure we have the least error when we predict a Y for a given X.
+Hence this a and b will define the outcomes while x & y are inputs or placeholders.
+Variable will keep changing during training and final values are used for prediction like in above case of a and b.
+
+##Constants
+Constant are immutable values which you cant change like in any other programs.
+
+ 
+
+
 # Neuron and Tensors ?
 If you understand neurons, the abstraction of neuron and neural network represents very closely a tensor flow network.
