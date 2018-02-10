@@ -32,8 +32,10 @@ Above components install command will update datalab instance components with la
 
 ```
 datalab create tensorflow-120
+or
+datalab create tensorflow-120 --zone asia-south-1a
 ```
-Above command will create a instance called tensorflow-120. Now you can from this shell run http://localhost:8081 to see the Jupyter lab session.
+Above command will create a instance called tensorflow-120. Now you can from this shell run http://localhost:8081 to see the Jupyter lab session. It will prompt to ask for zone and you can select one or add another command as given above.
 
 
 
