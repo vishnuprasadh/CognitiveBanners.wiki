@@ -33,6 +33,14 @@ gcloud source repos clone tensorflow-1202
 ```
 **Note: You could be charged for creating the repository on the cloud. One way to overcome is using below.**
 
+##Set default project and zone
+```
+gcloud config set core/project tensorflow-1202
+```
+gcloud config set compute/zone south-asia1-b
+```
+
+
 ## Datalab
 Datalab is a basic interactive interface which you can use to visualize and review data and build ML models over Google cloud.
 It is built on Jupyter (Yes, the pythong Notebook for many Python fans!). It can be used to run Bigtable queries and many other commands for core ML engine.
