@@ -10,7 +10,15 @@ gcloud config list
 ```
 Gives the account configuration list with which we have logged and default project and core of execution etc. 
 
-Hit following command to have a good knowledge of the same.
 ```
 gcloud config list --all
 ```
+Good view of all possible options in configuration
+
+```
+gcloud app describe
+```
+Lists the app details.It provides info about codebucket, appid, appname etc
+
+
+
