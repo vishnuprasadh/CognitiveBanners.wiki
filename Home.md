@@ -31,7 +31,7 @@ Once done, create a clone locally as
 ```
 gcloud source repos clone tensorflow-1202
 ```
-**Note: You could be charged for creating the repository on the cloud**
+**Note: You could be charged for creating the repository on the cloud. One way to overcome is using below.**
 
 ## Datalab
 Datalab is a basic interactive interface which you can use to visualize and review data and build ML models over Google cloud.
@@ -41,6 +41,10 @@ It is built on Jupyter (Yes, the pythong Notebook for many Python fans!). It can
 gcloud components install datalab
 ```
 Above components install command will update datalab instance components with latest version of packages.
+```
+datalab create --no-create-repository tensorflow-120
+```
+The above command will create a instance of datalab without repository as repo will cost you. If you want to ignore this, then go ahead and create repository as follows.
 
 ```
 datalab create tensorflow-120
