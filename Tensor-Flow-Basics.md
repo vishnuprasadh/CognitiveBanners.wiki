@@ -7,6 +7,7 @@ Tensor flow has tensor board and tensorflow serving. Tensor board is to view the
 # Tensor
 A tensor is basically a edge in a network. A network usually has a node and edge. Node is computations in concept and edge is the data items. These edge keeps connecting and changing at every computation and this edge represents the tensor. 
 
+## Rank and Shape
 A tensor has a data type and a shape. 
 Examples below:
 Rank 0 - this has only magnitude
@@ -39,7 +40,7 @@ X & Y will be inputs or placeholders used. We continue to tune a and b to ensure
 Hence this a and b will define the outcomes while x & y are inputs or placeholders.
 Variable will keep changing during training and final values are used for prediction like in above case of a and b.
 
-##Constants
+## Constants
 Constant are immutable values which you cant change like in any other programs.
 
  
