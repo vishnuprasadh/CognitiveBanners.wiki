@@ -25,4 +25,15 @@ Lists the app details.It provides info about codebucket, appid, appname etc
 Datalab is a basic interactive interface which you can use to visualize and review data and build ML models over Google cloud.
 It is built on Jupyter (Yes, the pythong Notebook for many Python fans!). It can be used to run Bigtable queries and many other commands for core ML engine.
 
+```
+gcloud components install datalab
+```
+Above components install command will update datalab instance components with latest version of packages.
+
+```
+datalab create tensorflow-120
+```
+Above command will create a instance called tensorflow-120. Now you can from this shell run http://localhost:8081 to see the Jupyter lab session.
+
+
 
