@@ -1,5 +1,6 @@
 # List of Key Google Cloud commands
 
+## GCloud basic commands
 ``` 
 gcloud auth list
 ```
@@ -20,5 +21,8 @@ gcloud app describe
 ```
 Lists the app details.It provides info about codebucket, appid, appname etc
 
+## Datalab
+Datalab is a basic interactive interface which you can use to visualize and review data and build ML models over Google cloud.
+It is built on Jupyter (Yes, the pythong Notebook for many Python fans!). It can be used to run Bigtable queries and many other commands for core ML engine.
 
 
