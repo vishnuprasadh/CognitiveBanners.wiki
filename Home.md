@@ -21,6 +21,17 @@ gcloud app describe
 ```
 Lists the app details.It provides info about codebucket, appid, appname etc
 
+##Repository
+Before you go any further, enable repositories in google cloud. First is you should go to console and enable the google cloud repository. Once done, you can go to command shell and create a repo with following command where i will have tensorflow-1202 repo created
+
+```
+gcloud source repos create tensorflow-1202
+```
+Once done, create a clone locally as 
+```
+gcloud source repos clone tensorflow-1202
+```
+
 ## Datalab
 Datalab is a basic interactive interface which you can use to visualize and review data and build ML models over Google cloud.
 It is built on Jupyter (Yes, the pythong Notebook for many Python fans!). It can be used to run Bigtable queries and many other commands for core ML engine.
