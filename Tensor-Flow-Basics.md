@@ -23,9 +23,12 @@ Rank2 - this is actually a matrix i.e. table of values. We can imagine this as h
 ```
 inputZ = tf.variable([[1,2],[3,4]],tf.int32])
 ```
-Rank 3 or above - this is more than two dimensions. There are variety of examples for this like when we do some vector analysis for health of an individual who is 35 years, smoking for 10 years with weight of 90Kg avg and height of 180cms you may want to represent the same as follows:
+Rank 3 or above - this is more than two dimensions. There are variety of examples for this like when we do some vector analysis for health of an individual who is 35 years, smoking for 10 years with weight of 90Kg avg and height of 180cms with male and female in the mix, you may end up with 3 rank. 
+A simple example is given below of Rank3 and Rank4.
 ```
-inputD1 = tf.zeros([35,10,90,180)
+inputD1 = tf.zeros([1,2,3])
+inputD2 = tf.zeros([1,2,3,4])
+
 ```
 
 # Neuron and Tensors ?
