@@ -48,10 +48,24 @@ with tf.Session() as sess:
 ```
 You can see feed_dict is used to pass values or placeholder values for weight.
 
+Note that we can use global initializer and variable initializer. Difference is in global initializer, all variables have been initialized while in case of variable initalizer we can selectively initalize a variable.
+
+```
+#global init
+initglobal = tf.global_variables_initalizer()
+
+#initalize a variable "a"
+initvariable = tf.variables_initializer([a])
+
+# session init is called
+with tf.session as sess:
+     sess.init(initglobal)
+
+```
+
 
 ## Constants
 Constant are immutable values which you cant change like in any other programs.
-
  
 
 
