@@ -8,3 +8,20 @@ Usually image has pixels, then colors, edge and corners. We start with pixels. L
 
 Now lets say we want to process about 20 images with above configuration. In that case we will run with a shape of (20,10,10,3) where 20 represents # of images, then pixel widthx height and then the RGB details in each of the pixels.
 
+## Train coordinator
+Lets review example given below. 
+Coordinator helps in processing  and coordinating multiple threads. A single coordinator will wait until all threads are done and returned. E.g. I load all images from tensor flows WholeFileReader and then call coordinator to ensure these are loaded in one go.
+
+```
+coord = tf.train.Coordinator()
+thread = tf.train.start_queue_runners(sess=sess, coord = coord)
+```
+Queuerunner is used then to spawn multiple threads to process tasks in parallel. The above queuerunner command will run with multithreaded and used with coordinators.
+
+We can use the expand_dims command as below to expand and add additional dimensions. Here 0 suggests the first index need to be added.
+```
+tf.expand_dims(listarray,0)
+```
+
+
+
