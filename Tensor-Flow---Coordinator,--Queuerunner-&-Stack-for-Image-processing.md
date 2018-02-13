@@ -52,8 +52,8 @@ We use tensorflow stack to convert a tensor of shape of R into R+1. E.g. if you 
 ##Flip & Crop
 Filp_up_down basically inverts the image while crop provides ability to crop based on the central_fraction passed.
 ```
-tf.image.flip_up_down(img)
-tf.image.
+img1 = tf.image.flip_up_down(img)
+img1 = tf.image.central_crop(img, central_fraction=0.75)
 
 ```
 In the above it takes 75% of central fraction and crops it. The output pixels will also proportionally change.
