@@ -23,5 +23,20 @@ We can use the expand_dims command as below to expand and add additional dimensi
 tf.expand_dims(listarray,0)
 ```
 
+## Coordinator
+Coordinator can be used to send a command to queue_runner to stop and coordinate so that all threads are done working and return.
+
+```
+coord.request_stop()
+coord.join(thread)
+```
+## Summary writer
+Using summary filewriter we can write the output into a session graph type and then output the same to a file.
+We use session run command as follows on tensor flow image function.
+```
+outputstring = sess.run(tf.summary.image("imagename0",image_tensor)
+
+```
+
 
 
