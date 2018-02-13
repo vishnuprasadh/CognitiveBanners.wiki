@@ -16,6 +16,7 @@ Coordinator helps in processing  and coordinating multiple threads. A single coo
 coord = tf.train.Coordinator()
 thread = tf.train.start_queue_runners(sess=sess, coord = coord)
 ```
+## QueueRunner
 Queuerunner is used then to spawn multiple threads to process tasks in parallel. The above queuerunner command will run with multithreaded and used with coordinators.
 
 We can use the expand_dims command as below to expand and add additional dimensions. Here 0 suggests the first index need to be added.
