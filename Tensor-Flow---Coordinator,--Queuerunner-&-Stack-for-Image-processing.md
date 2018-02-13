@@ -1,7 +1,4 @@
-# CNN
-Convolution neural network is one of the programming techniques used for machine learning based image processing.
-
-## How we represent in tensor ?
+## Images & Tensor Representation
 We have a shape based approach. 
 
 Usually image has pixels, then colors, edge and corners. We start with pixels. Lets say there is a image with pixel of 10x10 ie. 10 rows and 10 columns and the image representation in each pixel is RGB. This is represented as (10,10,3).
@@ -38,6 +35,11 @@ We use session run command as follows on tensor flow image function.
 outputstring = sess.run(tf.summary.image("imagename0",image_tensor)
 
 ```
+## Stack
+We use tensorflow stack
+
+##  CNN
+Convolution neural network is one of the programming techniques used for machine learning based image processing.
 
 
 
