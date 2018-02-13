@@ -36,7 +36,10 @@ outputstring = sess.run(tf.summary.image("imagename0",image_tensor)
 
 ```
 ## Stack
-We use tensorflow stack
+We use tensorflow stack to convert a tensor of shape of R into R+1. E.g. if you have 3D tensor, adding this call makes it 4D tensor output.
+```
+4doutput = tf.stack(list_of_3dinput)
+```
 
 ##  CNN
 Convolution neural network is one of the programming techniques used for machine learning based image processing.
