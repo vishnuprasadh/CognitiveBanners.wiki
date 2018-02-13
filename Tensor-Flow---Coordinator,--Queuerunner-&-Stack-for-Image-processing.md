@@ -7,6 +7,12 @@ Now lets say we want to process about 20 images with above configuration. In tha
 
 It is important that the size of images i.e. 10, 10, 3 is consistent for a group when we do the above. We cant have a mix of shapes in the tensor.
 
+We will use the image class in the tensor flow for all image operations which is accessed using following command.
+```
+import tensorflow as tf
+tf.image.*
+```
+
 ## Train coordinator
 Lets review example given below. 
 Coordinator helps in processing  and coordinating multiple threads. A single coordinator will wait until all threads are done and returned. E.g. I load all images from tensor flows WholeFileReader and then call coordinator to ensure these are loaded in one go.
@@ -42,6 +48,15 @@ We use tensorflow stack to convert a tensor of shape of R into R+1. E.g. if you 
 ```
 4doutput = tf.stack(list_of_3dinput)
 ```
+
+##Flip & Crop
+Filp_up_down basically inverts the image while crop provides ability to crop based on the central_fraction passed.
+```
+tf.image.flip_up_down(img)
+tf.image.
+
+```
+In the above it takes 75% of central fraction and crops it. The output pixels will also proportionally change.
 
 ##  CNN
 Convolution neural network is one of the programming techniques used for machine learning based image processing.
