@@ -5,6 +5,8 @@ Usually image has pixels, then colors, edge and corners. We start with pixels. L
 
 Now lets say we want to process about 20 images with above configuration. In that case we will run with a shape of (20,10,10,3) where 20 represents # of images, then pixel widthx height and then the RGB details in each of the pixels.
 
+It is important that the size of images i.e. 10, 10, 3 is consistent for a group when we do the above. We cant have a mix of shapes in the tensor.
+
 ## Train coordinator
 Lets review example given below. 
 Coordinator helps in processing  and coordinating multiple threads. A single coordinator will wait until all threads are done and returned. E.g. I load all images from tensor flows WholeFileReader and then call coordinator to ensure these are loaded in one go.
